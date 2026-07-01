@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0348/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 菩提道炬論
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B10/B10n0049.xml
+    old_id: B10n0049
+hash: sha256:ad409b3465b0744ac4604dd30032b8b07284d2383a02b9e718a3bf22aa320701

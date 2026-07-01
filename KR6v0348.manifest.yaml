@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR6v0348/v1
+canonical_location: https://kanripo.org/bkk/KR6v0348/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 菩提道炬論
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B10/B10n0049.xml
+    old_id: B10n0049
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0348_000.yaml, hash: 'sha256:ad409b3465b0744ac4604dd30032b8b07284d2383a02b9e718a3bf22aa320701'}
+  - {seq: 1, filename: KR6v0348_001.yaml, hash: 'sha256:9fcb9374295cfc5d7f76fd5c869f0516dfa88a182aa5ccd3923b8e0b7548661a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0348_001.markers.yaml, hash: 'sha256:212f9716fc669046200e19cc9177796a0670b7a538b8ec7cf4ce1f4ee27d1bc3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0348_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 1476
+  label: 菩提道炬論
+  type: juan
+  level: 1
+hash: sha256:b72078cd0a9b6aa91e0cc10e8f5964ecc7b93f8954a935ff0d16b7d225670db6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: B

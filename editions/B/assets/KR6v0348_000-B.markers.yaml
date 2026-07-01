@@ -1,0 +1,10 @@
+canonical_identifier: bkk:krp/KR6v0348/B/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6v0348_B_000-0076a, ed: B, 'n': 0076a, source_xml_id: B10.0049.0076a}
+  - {type: line-break, offset: 0, content: '', id: KR6v0348_B_000-0076a01, ed: B, 'n': 0076a01}
+  - {type: line-break, offset: 0, content: '', id: KR6v0348_B_000-0076a02, ed: B, 'n': 0076a02}
+  body: []
+  back: []
+hash: sha256:a2cf2ae07984f736db8c54ad7293c7740ec2e07b18d59174c66ea1c45414a20e

@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6v0348/B/v1
+canonical_location: https://kanripo.org/bkk/KR6v0348/B/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 菩提道炬論
+  identifiers:
+    krp: KR6v0348
+    cbeta: B10n0049
+    cbeta_old_id: B10n0049
+    authorityid: CA0006133
+    json_key: B0049
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B10/B10n0049.xml
+    old_id: B10n0049
+  edition:
+    short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0348_000-B.yaml, hash: 'sha256:ad409b3465b0744ac4604dd30032b8b07284d2383a02b9e718a3bf22aa320701'}
+  - {seq: 1, filename: KR6v0348_001-B.yaml, hash: 'sha256:f4e204f164950331c1bb8edd14e1a7f65f3e4289239935c4d2be1d9660718830'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0348_000-B.markers.yaml, hash: 'sha256:a2cf2ae07984f736db8c54ad7293c7740ec2e07b18d59174c66ea1c45414a20e'}
+  - {seq: 1, role: markers, filename: assets/KR6v0348_001-B.markers.yaml, hash: 'sha256:8407569b2ff4790862c9ce424ce0b7fcbe6659661595c58afaf4865d1a94ef14'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0348_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 1476
+  label: 菩提道炬論
+  type: juan
+  level: 1
+hash: sha256:82bf255b1bd04b21b09e3a0f4bf497cf0527f753dfcc3ef1d31d72869c199cd9
