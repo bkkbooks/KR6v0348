@@ -14,9 +14,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6v0348_000.yaml, hash: 'sha256:ad409b3465b0744ac4604dd30032b8b07284d2383a02b9e718a3bf22aa320701'}
-  - {seq: 1, filename: KR6v0348_001.yaml, hash: 'sha256:9fcb9374295cfc5d7f76fd5c869f0516dfa88a182aa5ccd3923b8e0b7548661a'}
+  - {seq: 1, filename: KR6v0348_001.yaml, hash: 'sha256:f4e204f164950331c1bb8edd14e1a7f65f3e4289239935c4d2be1d9660718830'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0348_001.markers.yaml, hash: 'sha256:212f9716fc669046200e19cc9177796a0670b7a538b8ec7cf4ce1f4ee27d1bc3'}
+  - {seq: 0, role: markers, filename: assets/KR6v0348_000.markers.yaml, hash: 'sha256:3e319faa62dbba5649612e70420740fcfccbe8a0f3c805d17fcceebec369ff19'}
+  - {seq: 1, role: markers, filename: assets/KR6v0348_001.markers.yaml, hash: 'sha256:cf2db1233672aba99414771a18e2ae089630a1cec7de97f5113782e15de2563f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -28,9 +29,6 @@ table_of_contents:
   label: 菩提道炬論
   type: juan
   level: 1
-hash: sha256:b72078cd0a9b6aa91e0cc10e8f5964ecc7b93f8954a935ff0d16b7d225670db6
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b8f8905e27c35bb7108385351a428605182e885c9e77a050a97974955bbc3c27
 editions:
 - short: B
